@@ -1,0 +1,57 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Gradle
+.gradle
+build/
+gradle/
+gradlew
+gradlew.bat
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+*.classpath
+*.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CI/CD
+.github/
+
+# Documentation
+README.md
+CONTRIBUTING.md
+LICENSE
+
+# Environment files
+.env
+.env.local
+.env.prod
+.env.*.local
+
+# Node modules (if any frontend build tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Database
+*.sql
+db/
+
+# Test coverage
+coverage/
+*.lcov
+
+# Temporary files
+*.log
+tmp/
+temp/
